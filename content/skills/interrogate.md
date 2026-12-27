@@ -1,0 +1,40 @@
+@@pl-guide
+**Po co jest ten skill.** Poddaje zmianę lub projekt krytycznemu przeglądowi przez kilku agentów, którzy próbują wykazać, że coś nie działa.
+
+**Kiedy go użyć.** Gdy chcesz znaleźć martwe punkty, przeprowadzić przegląd z udziałem wielu modeli lub sprawdzić sporny projekt przed dostarczeniem zmian.
+
+**Co daje w praktyce.** Raport zawiera tylko problemy potwierdzone uruchomieniem kodu. Skill nie wprowadza poprawek, więc decyzja o dalszych działaniach pozostaje po stronie użytkownika lub agenta prowadzącego.
+
+@@en-guide
+**Purpose.** Subjects a change or design to an adversarial review by several agents that try to show that something is broken.
+
+**When to use it.** When you want to find blind spots, run a multi-model review, or check a contested design before shipping.
+
+**What it gives you.** A report containing only problems proven by running code. The skill does not apply fixes, leaving the next steps to the user or the leading agent.
+
+@@pl
+**Opis:** Używaj dla poleceń „przesłuchaj”, „przegląd adwersaryjny”, „przegląd wieloma modelami”, „podważ to”, „przetestuj ten kod pod obciążeniem”, „znajdź martwe punkty” lub „rozłóż to na czynniki pierwsze”. Adwersarze próbują zepsuć zmianę lub projekt, a pozostają tylko ustalenia udowodnione uruchomieniem.
+
+Adwersarze próbują zepsuć zmianę lub projekt. Ustalenie pozostaje tylko wtedy, gdy udowodni je uruchomienie. Zaraportuj ustalenia. Nie wprowadzaj poprawek.
+
+### Określ ramy
+
+Zakresem jest to, co wskaże użytkownik. W przeciwnym razie jest to diff gałęzi od jej wspólnego przodka z gałęzią bazową (merge base) aż po bieżące drzewo robocze. Sformułuj intencję za pomocą skilla **in-your-own-words**, na podstawie wiadomości użytkownika, commitów i opisu PR. Zapytaj użytkownika, gdy intencja jest niejasna.
+
+### Rozdziel pracę
+
+Wykonaj kroki 3 i 4 fazy A oraz fazę B skilla **arena**, z czterema zmianami. Odczytaj wiersz `interrogate reviewers` zamiast `arena runners`. Skopiuj niezatwierdzone commitem zmiany z zakresu do każdego worktree (osobnego katalogu roboczego Git). Uruchom każdego adwersarza jako `generalPurpose`. Zamiast zadania i uzasadnienia z areny przekaż każdemu adwersarzowi zakres, intencję i następującą instrukcję:
+
+> Zepsuj tę zmianę. Udowodnij każde ustalenie uruchomieniem rzeczywistego kodu, na przykład testem zakończonym niepowodzeniem, skryptem odtwarzającym błąd lub wynikiem polecenia pokazującym nieprawidłowe zachowanie. W przypadku projektu lub planu uruchom prototyp albo zbadaj bieżące drzewo kodu. Sposoby odtwarzania błędów przechowuj we własnym worktree. Każde ustalenie zgłoś z tytułem, dokładnym poleceniem, wynikiem, który wypisało, oraz wynikiem wymaganym przez intencję. Pomiń wszystko, czego nie uruchomiono. Obejmuje to styl, nazewnictwo, strukturę oraz ryzyka, które nabiorą znaczenia dopiero po przyszłej zmianie. Brak ustaleń jest prawidłowym wynikiem.
+
+### Zweryfikuj
+
+Zweryfikuj każde ustalenie zgodnie z fazą F areny, ponownie uruchamiając jego polecenie. Zachowaj ustalenie, gdy wynik pokazuje niepowodzenie, a to niepowodzenie narusza intencję. Odrzuć pozostałe. Połącz ustalenia, które mają wspólną przyczynę źródłową.
+
+Pomiń fazy C, D i E areny. Adwersarze znajdują różne błędy, więc werdykt zachowuje każde zweryfikowane ustalenie, a nie listę jednego adwersarza.
+
+### Wynik
+
+- **Intencja**: jej ponowne sformułowanie.
+- **Ustalenia**: dla każdego zweryfikowanego ustalenia podaj polecenie, jego wynik, sposób naruszenia intencji oraz adwersarzy, którzy je znaleźli. Gdy nie pozostanie żadne ustalenie, napisz „brak zweryfikowanych ustaleń”.
+- **Odrzucone**: dla każdego adwersarza podaj liczbę odrzuconych ustaleń i powód odrzucenia.

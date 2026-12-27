@@ -1,0 +1,47 @@
+---
+title: "Praca autonomiczna"
+description: "Playbook Autonomous run z pstack 0.15.51 — omówienie, pełne tłumaczenie i angielski oryginał."
+---
+
+# Praca autonomiczna
+
+<span class="doc-tag">Playbook · <code>autonomous-run</code></span>
+
+<GuideBox>
+
+**Po co jest ten playbook.** Pozwala agentowi samodzielnie pracować w pętli aż do osiągnięcia z góry określonego, sprawdzalnego warunku zakończenia.
+
+**Kiedy go użyć.** Gdy zadanie wymaga wielu iteracji lub oczekiwania na zdarzenia, a ty chcesz zostawić agenta bez bieżącego nadzoru. Na przykład: „Pracuj, aż wszystkie testy modułu płatności przejdą”.
+
+**Co daje w praktyce.** Agent sam ustala, kiedy wznowić pracę, zapisuje postęp każdej iteracji i odrzuca zmiany, które nie pomogły. Do człowieka wraca tylko przy działaniach nieodwracalnych, rzeczywistych decyzjach produktowych lub gdy utknie.
+
+</GuideBox>
+
+## Tłumaczenie
+
+### Autonomous run {#autonomous-run}
+
+**Ty odpowiadasz za warunek zakończenia. Zdefiniuj ukończenie, a następnie dąż do niego bez zatrzymywania się.**
+
+1. Przed pierwszą iteracją określ warunek zakończenia jako sprawdzalny warunek logiczny (testy przechodzą, błąd odtwarzany w teście jest naprawiony, wszystkie N PR są scalone, różnica między pikselami wynosi zero).
+2. Wybierz mechanizm wznawiania pracy za pomocą polecenia `/loop` w Cursorze (jest wbudowane, nie jest skillem pstack). Dla zdarzenia, które można obserwować (CI, scalenie, przesunięcie referencji Git), uruchom monitorującego subagenta, który wznowi twoją pracę po wystąpieniu zdarzenia, z zapasowym okresowym sygnałem w długich odstępach czasu. Jeśli nie ma takiego zdarzenia, użyj okresowego sygnału w stałych odstępach, dobranych do momentu, w którym warto ponownie sprawdzić wynik. Dobierz poziom rozumowania każdego subagenta do zadania, zgodnie z sekcją Subagents.
+3. W każdej iteracji wprowadź najmniejszą zmianę uzasadnioną dowodami, zweryfikuj ją względem warunku zakończenia, zatwierdź ją commitem, jeśli przybliżyła do celu, i odrzuć zmiany, które nie pomogły. Dodatkowe zabezpieczenia, które „mogą pomóc”, są wycofywane, a nie pozostawiane przy okazji.
+   Ustal kolejność pracy za pomocą skilla zasady **sequence-verifiable-units**, weryfikując każdą część przed następną zamiast zbierać kontrole na końcu.
+4. Odkrycia dokonane w trakcie pracy, które wspierają cel, należą do ciebie. Sam zajmij się niedziałającymi skillami, powiązanymi błędami, niestabilnymi mechanizmami weryfikacji, zbędnymi uwagami z przeglądu, awariami narzędzi, porzuconymi zadaniami następczymi i możliwymi do naprawienia rozbieżnościami, korzystając z poteto-mode. Poprawki wykraczające poza główny tok pracy umieść w osobnym PR. Nie odkładaj odwracalnej pracy dla człowieka i nie używaj `AskQuestion`. Zgłaszaj tylko działania nieodwracalne, rzeczywiste decyzje dotyczące produktu lub preferencji, których nie rozstrzygnie żaden eksperyment, albo sytuację rzeczywistego impasu. Warunek zakończenia pozostaje głównym kierunkiem pracy; wracaj do niego po każdej poprawce pobocznej.
+5. Zapisuj punkt kontrolny każdej iteracji za pomocą skilla **show-me-your-work**: jeden wiersz opisujący, co się zmieniło i czy zmienił się stan warunku zakończenia.
+6. Zatrzymaj się, gdy warunek zakończenia zostanie spełniony. Zastój nie jest powodem do zatrzymania, więc kontynuuj i zmień podejście, aby go przełamać. Zgłoś rzeczywisty impas zamiast kręcić się w kółko i nigdy nie łagodź warunku zakończenia, aby ogłosić sukces.
+
+**Odpowiedź:** warunek zakończenia, wykonane iteracje, co wprowadzono, co odrzucono, końcowy stan warunku zakończenia.
+
+## Oryginał
+
+<details class="source-doc">
+<summary><span>Oryginał angielski — pstack 0.15.51</span><span class="source-doc__toggle" aria-hidden="true"></span></summary>
+
+<div class="source-doc__path">skills/poteto-mode/playbooks/autonomous-run.md</div>
+
+<<< @/sources/skills/poteto-mode/playbooks/autonomous-run.md {md}
+
+</details>
+
+Zobacz też: [Bezpieczne wstrzymanie pracy](/playbooks/pause-safely), [Nie blokuj pracy w oczekiwaniu na człowieka](/principles/never-block-on-the-human), [Dziel pracę na sprawdzalne części](/principles/sequence-verifiable-units).

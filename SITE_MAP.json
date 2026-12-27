@@ -1,0 +1,1812 @@
+{
+  "pstackVersion": "0.15.51",
+  "upstream": "/home/box/agent-data/plugins/cache/cursor-public/pstack/bcb1b6a7e2ff21ce0adcc5810bf5fbfb5879805a",
+  "batches": {
+    "0": "Strona główna utworzona w wersji poglądowej",
+    "1": "Wprowadzenie, struktura, punkty wejścia, agenci, oficjalny przewodnik, Benny i podsumowanie",
+    "2": "Playbooki i zasady; dwie strony przykładowe utworzono już w wersji poglądowej",
+    "3": "Skille narzędziowe"
+  },
+  "counts": {
+    "totalPages": 115,
+    "totalLocalizedPages": 230,
+    "byBatch": {
+      "0": {
+        "pages": 1,
+        "localizedPages": 2
+      },
+      "1": {
+        "pages": 30,
+        "localizedPages": 60
+      },
+      "2": {
+        "pages": 48,
+        "localizedPages": 96
+      },
+      "3": {
+        "pages": 36,
+        "localizedPages": 72
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "batch": 0,
+      "section": "home",
+      "pl": "docs/index.md",
+      "en": "docs/en/index.md",
+      "title": {
+        "pl": "Przewodnik po pstack",
+        "en": "Guide to pstack"
+      },
+      "sources": []
+    },
+    {
+      "id": "intro/what-is-pstack",
+      "batch": 1,
+      "section": "intro",
+      "pl": "docs/intro/what-is-pstack.md",
+      "en": "docs/en/intro/what-is-pstack.md",
+      "title": {
+        "pl": "Czym jest pstack",
+        "en": "What is pstack"
+      },
+      "sources": []
+    },
+    {
+      "id": "intro/how-to-read",
+      "batch": 1,
+      "section": "intro",
+      "pl": "docs/intro/how-to-read.md",
+      "en": "docs/en/intro/how-to-read.md",
+      "title": {
+        "pl": "Jak czytać ten przewodnik",
+        "en": "How to read this guide"
+      },
+      "sources": []
+    },
+    {
+      "id": "structure/physical",
+      "batch": 1,
+      "section": "structure",
+      "pl": "docs/structure/physical.md",
+      "en": "docs/en/structure/physical.md",
+      "title": {
+        "pl": "Struktura plików",
+        "en": "File structure"
+      },
+      "sources": []
+    },
+    {
+      "id": "structure/architecture",
+      "batch": 1,
+      "section": "structure",
+      "pl": "docs/structure/architecture.md",
+      "en": "docs/en/structure/architecture.md",
+      "title": {
+        "pl": "Architektura czterech warstw",
+        "en": "Four-layer architecture"
+      },
+      "sources": []
+    },
+    {
+      "id": "structure/lifecycle",
+      "batch": 1,
+      "section": "structure",
+      "pl": "docs/structure/lifecycle.md",
+      "en": "docs/en/structure/lifecycle.md",
+      "title": {
+        "pl": "Przebieg zadania w dziesięciu krokach",
+        "en": "Task lifecycle in ten steps"
+      },
+      "sources": []
+    },
+    {
+      "id": "entry/poteto-mode",
+      "batch": 1,
+      "section": "entry",
+      "pl": "docs/entry/poteto-mode.md",
+      "en": "docs/en/entry/poteto-mode.md",
+      "title": {
+        "pl": "poteto-mode",
+        "en": "poteto-mode"
+      },
+      "sources": [
+        "skills/poteto-mode/SKILL.md"
+      ]
+    },
+    {
+      "id": "entry/readme",
+      "batch": 1,
+      "section": "entry",
+      "pl": "docs/entry/readme.md",
+      "en": "docs/en/entry/readme.md",
+      "title": {
+        "pl": "README pstack",
+        "en": "pstack README"
+      },
+      "sources": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "entry/claude-code",
+      "batch": 1,
+      "section": "entry",
+      "pl": "docs/entry/claude-code.md",
+      "en": "docs/en/entry/claude-code.md",
+      "title": {
+        "pl": "pstack w Claude Code",
+        "en": "pstack in Claude Code"
+      },
+      "sources": [
+        "docs/harness/claude-code.md"
+      ]
+    },
+    {
+      "id": "entry/bugbot-triage",
+      "batch": 1,
+      "section": "entry",
+      "pl": "docs/entry/bugbot-triage.md",
+      "en": "docs/en/entry/bugbot-triage.md",
+      "title": {
+        "pl": "Obsługa komentarzy Bugbota",
+        "en": "Bugbot triage"
+      },
+      "sources": [
+        "skills/poteto-mode/references/bugbot-triage.md"
+      ]
+    },
+    {
+      "id": "agents/poteto-agent",
+      "batch": 1,
+      "section": "agents",
+      "pl": "docs/agents/poteto-agent.md",
+      "en": "docs/en/agents/poteto-agent.md",
+      "title": {
+        "pl": "poteto-agent",
+        "en": "poteto-agent"
+      },
+      "sources": [
+        "agents/poteto-agent.md"
+      ]
+    },
+    {
+      "id": "agents/worker",
+      "batch": 1,
+      "section": "agents",
+      "pl": "docs/agents/worker.md",
+      "en": "docs/en/agents/worker.md",
+      "title": {
+        "pl": "Reguły dla subagentów",
+        "en": "Worker rules"
+      },
+      "sources": [
+        "skills/poteto-mode/worker.md"
+      ]
+    },
+    {
+      "id": "agents/comment-sicko",
+      "batch": 1,
+      "section": "agents",
+      "pl": "docs/agents/comment-sicko.md",
+      "en": "docs/en/agents/comment-sicko.md",
+      "title": {
+        "pl": "Comment Sicko",
+        "en": "Comment Sicko"
+      },
+      "sources": [
+        "agents/comment-sicko.md"
+      ]
+    },
+    {
+      "id": "guide/index",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/index.md",
+      "en": "docs/en/guide/index.md",
+      "title": {
+        "pl": "Oficjalny przewodnik",
+        "en": "Official guide"
+      },
+      "sources": [
+        "docs/guide/README.md"
+      ]
+    },
+    {
+      "id": "guide/01-setup",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/01-setup.md",
+      "en": "docs/en/guide/01-setup.md",
+      "title": {
+        "pl": "Instalacja i konfiguracja",
+        "en": "Set up pstack"
+      },
+      "sources": [
+        "docs/guide/01-setup.md"
+      ]
+    },
+    {
+      "id": "guide/02-poteto-mode",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/02-poteto-mode.md",
+      "en": "docs/en/guide/02-poteto-mode.md",
+      "title": {
+        "pl": "Codzienna praca z poteto-mode",
+        "en": "Route work through `/poteto-mode`"
+      },
+      "sources": [
+        "docs/guide/02-poteto-mode.md"
+      ]
+    },
+    {
+      "id": "guide/03-understand",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/03-understand.md",
+      "en": "docs/en/guide/03-understand.md",
+      "title": {
+        "pl": "Rozumienie kodu",
+        "en": "Understand the code before changing it"
+      },
+      "sources": [
+        "docs/guide/03-understand.md"
+      ]
+    },
+    {
+      "id": "guide/04-design",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/04-design.md",
+      "en": "docs/en/guide/04-design.md",
+      "title": {
+        "pl": "Projektowanie zmian",
+        "en": "Design before you write code"
+      },
+      "sources": [
+        "docs/guide/04-design.md"
+      ]
+    },
+    {
+      "id": "guide/05-build-and-clean",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/05-build-and-clean.md",
+      "en": "docs/en/guide/05-build-and-clean.md",
+      "title": {
+        "pl": "Budowanie i porządkowanie kodu",
+        "en": "Build the change and clean the diff"
+      },
+      "sources": [
+        "docs/guide/05-build-and-clean.md"
+      ]
+    },
+    {
+      "id": "guide/06-verify-and-ship",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/06-verify-and-ship.md",
+      "en": "docs/en/guide/06-verify-and-ship.md",
+      "title": {
+        "pl": "Weryfikacja i dostarczanie zmian",
+        "en": "Verify the result and open a PR"
+      },
+      "sources": [
+        "docs/guide/06-verify-and-ship.md"
+      ]
+    },
+    {
+      "id": "guide/07-overnight",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/07-overnight.md",
+      "en": "docs/en/guide/07-overnight.md",
+      "title": {
+        "pl": "Praca bez nadzoru",
+        "en": "Run work while you sleep"
+      },
+      "sources": [
+        "docs/guide/07-overnight.md"
+      ]
+    },
+    {
+      "id": "guide/08-principles",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/08-principles.md",
+      "en": "docs/en/guide/08-principles.md",
+      "title": {
+        "pl": "Korzystanie z zasad",
+        "en": "Steer with principle names"
+      },
+      "sources": [
+        "docs/guide/08-principles.md"
+      ]
+    },
+    {
+      "id": "guide/09-make-it-yours",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/09-make-it-yours.md",
+      "en": "docs/en/guide/09-make-it-yours.md",
+      "title": {
+        "pl": "Dostosowanie pstack do siebie",
+        "en": "Make it yours"
+      },
+      "sources": [
+        "docs/guide/09-make-it-yours.md"
+      ]
+    },
+    {
+      "id": "guide/10-recipes-and-pitfalls",
+      "batch": 1,
+      "section": "guide",
+      "pl": "docs/guide/10-recipes-and-pitfalls.md",
+      "en": "docs/en/guide/10-recipes-and-pitfalls.md",
+      "title": {
+        "pl": "Przepisy i pułapki",
+        "en": "Recipes and pitfalls"
+      },
+      "sources": [
+        "docs/guide/10-recipes-and-pitfalls.md"
+      ]
+    },
+    {
+      "id": "benny/index",
+      "batch": 1,
+      "section": "benny",
+      "pl": "docs/benny/index.md",
+      "en": "docs/en/benny/index.md",
+      "title": {
+        "pl": "Automatyzacja Benny",
+        "en": "Benny automation"
+      },
+      "sources": [
+        "automations/benny/README.md"
+      ]
+    },
+    {
+      "id": "benny/for-agents",
+      "batch": 1,
+      "section": "benny",
+      "pl": "docs/benny/for-agents.md",
+      "en": "docs/en/benny/for-agents.md",
+      "title": {
+        "pl": "Benny: instrukcje dla agentów",
+        "en": "Benny: instructions for agents"
+      },
+      "sources": [
+        "automations/benny/FOR_AGENTS.md"
+      ]
+    },
+    {
+      "id": "benny/setup",
+      "batch": 1,
+      "section": "benny",
+      "pl": "docs/benny/setup.md",
+      "en": "docs/en/benny/setup.md",
+      "title": {
+        "pl": "Konfiguracja Benny",
+        "en": "Setting up Benny"
+      },
+      "sources": [
+        "automations/benny/skills/setup-benny/SKILL.md"
+      ]
+    },
+    {
+      "id": "benny/triage",
+      "batch": 1,
+      "section": "benny",
+      "pl": "docs/benny/triage.md",
+      "en": "docs/en/benny/triage.md",
+      "title": {
+        "pl": "Benny: klasyfikacja zgłoszeń",
+        "en": "Benny: issue triage"
+      },
+      "sources": [
+        "automations/benny/skills/triage-issue-reports/SKILL.md",
+        "automations/benny/skills/triage-issue-reports/references/routing.example.md"
+      ]
+    },
+    {
+      "id": "benny/reproduce-and-fix",
+      "batch": 1,
+      "section": "benny",
+      "pl": "docs/benny/reproduce-and-fix.md",
+      "en": "docs/en/benny/reproduce-and-fix.md",
+      "title": {
+        "pl": "Benny: odtwarzanie i naprawa błędów",
+        "en": "Benny: reproducing and fixing issues"
+      },
+      "sources": [
+        "automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
+        "automations/benny/skills/reproduce-and-fix-issues/references/control-adapter.md",
+        "automations/benny/skills/reproduce-and-fix-issues/references/feature-map.example.md",
+        "automations/benny/skills/reproduce-and-fix-issues/references/verify-existing-fix.md"
+      ]
+    },
+    {
+      "id": "benny/templates",
+      "batch": 1,
+      "section": "benny",
+      "pl": "docs/benny/templates.md",
+      "en": "docs/en/benny/templates.md",
+      "title": {
+        "pl": "Benny: szablony i konfiguracja",
+        "en": "Benny: templates and configuration"
+      },
+      "sources": [
+        "automations/benny/templates/triage-automation-prompt.md",
+        "automations/benny/templates/reproduce-automation-prompt.md",
+        "automations/benny/templates/configuration.example.yaml"
+      ]
+    },
+    {
+      "id": "takeaways",
+      "batch": 1,
+      "section": "takeaways",
+      "pl": "docs/takeaways.md",
+      "en": "docs/en/takeaways.md",
+      "title": {
+        "pl": "Podsumowanie",
+        "en": "Takeaways"
+      },
+      "sources": []
+    },
+    {
+      "id": "playbooks/index",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/index.md",
+      "en": "docs/en/playbooks/index.md",
+      "title": {
+        "pl": "Playbooki",
+        "en": "Playbooks"
+      },
+      "sources": []
+    },
+    {
+      "id": "playbooks/investigation",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/investigation.md",
+      "en": "docs/en/playbooks/investigation.md",
+      "title": {
+        "pl": "Rozpoznanie problemu",
+        "en": "Investigation"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/investigation.md"
+      ]
+    },
+    {
+      "id": "playbooks/bug-fix",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/bug-fix.md",
+      "en": "docs/en/playbooks/bug-fix.md",
+      "title": {
+        "pl": "Naprawa błędu",
+        "en": "Bug fix"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/bug-fix.md"
+      ]
+    },
+    {
+      "id": "playbooks/perf-issue",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/perf-issue.md",
+      "en": "docs/en/playbooks/perf-issue.md",
+      "title": {
+        "pl": "Problem z wydajnością",
+        "en": "Perf issue"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/perf-issue.md"
+      ]
+    },
+    {
+      "id": "playbooks/hillclimb",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/hillclimb.md",
+      "en": "docs/en/playbooks/hillclimb.md",
+      "title": {
+        "pl": "Stopniowa poprawa wyników",
+        "en": "Hillclimb"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/hillclimb.md"
+      ]
+    },
+    {
+      "id": "playbooks/runtime-forensics",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/runtime-forensics.md",
+      "en": "docs/en/playbooks/runtime-forensics.md",
+      "title": {
+        "pl": "Analiza działającego programu",
+        "en": "Runtime forensics"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/runtime-forensics.md"
+      ]
+    },
+    {
+      "id": "playbooks/trace-forensics",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/trace-forensics.md",
+      "en": "docs/en/playbooks/trace-forensics.md",
+      "title": {
+        "pl": "Analiza śladów wykonania",
+        "en": "Trace forensics"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/trace-forensics.md"
+      ]
+    },
+    {
+      "id": "playbooks/feature",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/feature.md",
+      "en": "docs/en/playbooks/feature.md",
+      "title": {
+        "pl": "Nowa funkcja",
+        "en": "Feature"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/feature.md"
+      ]
+    },
+    {
+      "id": "playbooks/refactoring",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/refactoring.md",
+      "en": "docs/en/playbooks/refactoring.md",
+      "title": {
+        "pl": "Refaktoryzacja",
+        "en": "Refactoring"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/refactoring.md"
+      ]
+    },
+    {
+      "id": "playbooks/prototype",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/prototype.md",
+      "en": "docs/en/playbooks/prototype.md",
+      "title": {
+        "pl": "Prototyp",
+        "en": "Prototype"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/prototype.md"
+      ]
+    },
+    {
+      "id": "playbooks/visual-parity",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/visual-parity.md",
+      "en": "docs/en/playbooks/visual-parity.md",
+      "title": {
+        "pl": "Zgodność wizualna",
+        "en": "Visual parity"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/visual-parity.md"
+      ]
+    },
+    {
+      "id": "playbooks/authoring-a-skill",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/authoring-a-skill.md",
+      "en": "docs/en/playbooks/authoring-a-skill.md",
+      "title": {
+        "pl": "Tworzenie skilla",
+        "en": "Authoring a skill"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/authoring-a-skill.md"
+      ]
+    },
+    {
+      "id": "playbooks/eval",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/eval.md",
+      "en": "docs/en/playbooks/eval.md",
+      "title": {
+        "pl": "Ewaluacja",
+        "en": "Eval"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/eval.md"
+      ]
+    },
+    {
+      "id": "playbooks/babysit",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/babysit.md",
+      "en": "docs/en/playbooks/babysit.md",
+      "title": {
+        "pl": "Pilnowanie PR",
+        "en": "Babysit"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/babysit.md"
+      ]
+    },
+    {
+      "id": "playbooks/shipping",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/shipping.md",
+      "en": "docs/en/playbooks/shipping.md",
+      "title": {
+        "pl": "Dostarczanie zmian",
+        "en": "Shipping"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/shipping.md"
+      ]
+    },
+    {
+      "id": "playbooks/autonomous-run",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/autonomous-run.md",
+      "en": "docs/en/playbooks/autonomous-run.md",
+      "title": {
+        "pl": "Praca autonomiczna",
+        "en": "Autonomous run"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/autonomous-run.md"
+      ]
+    },
+    {
+      "id": "playbooks/autopilot-full",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/autopilot-full.md",
+      "en": "docs/en/playbooks/autopilot-full.md",
+      "title": {
+        "pl": "Pełny autopilot",
+        "en": "Autopilot-full"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/autopilot-full.md"
+      ]
+    },
+    {
+      "id": "playbooks/autopilot-stack",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/autopilot-stack.md",
+      "en": "docs/en/playbooks/autopilot-stack.md",
+      "title": {
+        "pl": "Autopilot dla stosu zmian",
+        "en": "Autopilot-stack"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/autopilot-stack.md"
+      ]
+    },
+    {
+      "id": "playbooks/session-pickup",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/session-pickup.md",
+      "en": "docs/en/playbooks/session-pickup.md",
+      "title": {
+        "pl": "Wznowienie sesji",
+        "en": "Session pickup"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/session-pickup.md"
+      ]
+    },
+    {
+      "id": "playbooks/pause-safely",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/pause-safely.md",
+      "en": "docs/en/playbooks/pause-safely.md",
+      "title": {
+        "pl": "Bezpieczne wstrzymanie pracy",
+        "en": "Pause safely"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/pause-safely.md"
+      ]
+    },
+    {
+      "id": "playbooks/multi-phase-plan",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/multi-phase-plan.md",
+      "en": "docs/en/playbooks/multi-phase-plan.md",
+      "title": {
+        "pl": "Plan wieloetapowy",
+        "en": "Multi-phase plan"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/multi-phase-plan.md"
+      ]
+    },
+    {
+      "id": "playbooks/worktree-cleanup",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/worktree-cleanup.md",
+      "en": "docs/en/playbooks/worktree-cleanup.md",
+      "title": {
+        "pl": "Porządkowanie worktree",
+        "en": "Worktree cleanup"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/worktree-cleanup.md"
+      ]
+    },
+    {
+      "id": "playbooks/opening-a-pr",
+      "batch": 2,
+      "section": "playbooks",
+      "pl": "docs/playbooks/opening-a-pr.md",
+      "en": "docs/en/playbooks/opening-a-pr.md",
+      "title": {
+        "pl": "Otwieranie PR",
+        "en": "Opening a PR"
+      },
+      "sources": [
+        "skills/poteto-mode/playbooks/opening-a-pr.md"
+      ]
+    },
+    {
+      "id": "principles/index",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/index.md",
+      "en": "docs/en/principles/index.md",
+      "title": {
+        "pl": "Zasady",
+        "en": "Principles"
+      },
+      "sources": []
+    },
+    {
+      "id": "principles/laziness-protocol",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/laziness-protocol.md",
+      "en": "docs/en/principles/laziness-protocol.md",
+      "title": {
+        "pl": "Protokół lenistwa",
+        "en": "Laziness Protocol"
+      },
+      "sources": [
+        "skills/principle-laziness-protocol/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/foundational-thinking",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/foundational-thinking.md",
+      "en": "docs/en/principles/foundational-thinking.md",
+      "title": {
+        "pl": "Myślenie o podstawach",
+        "en": "Foundational Thinking"
+      },
+      "sources": [
+        "skills/principle-foundational-thinking/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/redesign-from-first-principles",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/redesign-from-first-principles.md",
+      "en": "docs/en/principles/redesign-from-first-principles.md",
+      "title": {
+        "pl": "Projektuj od podstaw",
+        "en": "Redesign From First Principles"
+      },
+      "sources": [
+        "skills/principle-redesign-from-first-principles/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/attack-the-premise",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/attack-the-premise.md",
+      "en": "docs/en/principles/attack-the-premise.md",
+      "title": {
+        "pl": "Sprawdź założenie",
+        "en": "Attack the Premise"
+      },
+      "sources": [
+        "skills/principle-attack-the-premise/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/subtract-before-you-add",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/subtract-before-you-add.md",
+      "en": "docs/en/principles/subtract-before-you-add.md",
+      "title": {
+        "pl": "Usuń, zanim dodasz",
+        "en": "Subtract Before You Add"
+      },
+      "sources": [
+        "skills/principle-subtract-before-you-add/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/minimize-reader-load",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/minimize-reader-load.md",
+      "en": "docs/en/principles/minimize-reader-load.md",
+      "title": {
+        "pl": "Zmniejsz wysiłek czytelnika",
+        "en": "Minimize Reader Load"
+      },
+      "sources": [
+        "skills/principle-minimize-reader-load/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/outcome-oriented-execution",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/outcome-oriented-execution.md",
+      "en": "docs/en/principles/outcome-oriented-execution.md",
+      "title": {
+        "pl": "Działaj z myślą o wyniku",
+        "en": "Outcome-Oriented Execution"
+      },
+      "sources": [
+        "skills/principle-outcome-oriented-execution/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/experience-first",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/experience-first.md",
+      "en": "docs/en/principles/experience-first.md",
+      "title": {
+        "pl": "Najpierw doświadczenie użytkownika",
+        "en": "Experience First"
+      },
+      "sources": [
+        "skills/principle-experience-first/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/exhaust-the-design-space",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/exhaust-the-design-space.md",
+      "en": "docs/en/principles/exhaust-the-design-space.md",
+      "title": {
+        "pl": "Zbadaj różne warianty projektu",
+        "en": "Exhaust the Design Space"
+      },
+      "sources": [
+        "skills/principle-exhaust-the-design-space/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/build-the-lever",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/build-the-lever.md",
+      "en": "docs/en/principles/build-the-lever.md",
+      "title": {
+        "pl": "Zbuduj narzędzie",
+        "en": "Build the Lever"
+      },
+      "sources": [
+        "skills/principle-build-the-lever/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/model-the-domain",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/model-the-domain.md",
+      "en": "docs/en/principles/model-the-domain.md",
+      "title": {
+        "pl": "Modeluj domenę",
+        "en": "Model the Domain"
+      },
+      "sources": [
+        "skills/principle-model-the-domain/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/boundary-discipline",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/boundary-discipline.md",
+      "en": "docs/en/principles/boundary-discipline.md",
+      "title": {
+        "pl": "Dyscyplina na granicach",
+        "en": "Boundary Discipline"
+      },
+      "sources": [
+        "skills/principle-boundary-discipline/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/type-system-discipline",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/type-system-discipline.md",
+      "en": "docs/en/principles/type-system-discipline.md",
+      "title": {
+        "pl": "Dyscyplina systemu typów",
+        "en": "Type System Discipline"
+      },
+      "sources": [
+        "skills/principle-type-system-discipline/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/make-operations-idempotent",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/make-operations-idempotent.md",
+      "en": "docs/en/principles/make-operations-idempotent.md",
+      "title": {
+        "pl": "Twórz operacje idempotentne",
+        "en": "Make Operations Idempotent"
+      },
+      "sources": [
+        "skills/principle-make-operations-idempotent/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/migrate-callers-then-delete-legacy-apis",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/migrate-callers-then-delete-legacy-apis.md",
+      "en": "docs/en/principles/migrate-callers-then-delete-legacy-apis.md",
+      "title": {
+        "pl": "Przenieś wywołania i usuń stare API",
+        "en": "Migrate Callers Then Delete Legacy APIs"
+      },
+      "sources": [
+        "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/separate-before-serializing-shared-state",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/separate-before-serializing-shared-state.md",
+      "en": "docs/en/principles/separate-before-serializing-shared-state.md",
+      "title": {
+        "pl": "Rozdzielaj współdzielony stan przed szeregowaniem",
+        "en": "Separate Before Serializing Shared State"
+      },
+      "sources": [
+        "skills/principle-separate-before-serializing-shared-state/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/prove-it-works",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/prove-it-works.md",
+      "en": "docs/en/principles/prove-it-works.md",
+      "title": {
+        "pl": "Udowodnij, że działa",
+        "en": "Prove It Works"
+      },
+      "sources": [
+        "skills/principle-prove-it-works/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/fix-root-causes",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/fix-root-causes.md",
+      "en": "docs/en/principles/fix-root-causes.md",
+      "title": {
+        "pl": "Usuwaj przyczyny problemów",
+        "en": "Fix Root Causes"
+      },
+      "sources": [
+        "skills/principle-fix-root-causes/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/sequence-verifiable-units",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/sequence-verifiable-units.md",
+      "en": "docs/en/principles/sequence-verifiable-units.md",
+      "title": {
+        "pl": "Dziel pracę na sprawdzalne części",
+        "en": "Sequence work into verifiable units"
+      },
+      "sources": [
+        "skills/principle-sequence-verifiable-units/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/test-behavior-not-implementation",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/test-behavior-not-implementation.md",
+      "en": "docs/en/principles/test-behavior-not-implementation.md",
+      "title": {
+        "pl": "Testuj zachowanie, nie implementację",
+        "en": "Test Behavior, Not Implementation"
+      },
+      "sources": [
+        "skills/principle-test-behavior-not-implementation/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/explain-the-number",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/explain-the-number.md",
+      "en": "docs/en/principles/explain-the-number.md",
+      "title": {
+        "pl": "Wyjaśnij liczbę",
+        "en": "Explain the Number"
+      },
+      "sources": [
+        "skills/principle-explain-the-number/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/guard-the-context-window",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/guard-the-context-window.md",
+      "en": "docs/en/principles/guard-the-context-window.md",
+      "title": {
+        "pl": "Chroń okno kontekstu",
+        "en": "Guard the Context Window"
+      },
+      "sources": [
+        "skills/principle-guard-the-context-window/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/never-block-on-the-human",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/never-block-on-the-human.md",
+      "en": "docs/en/principles/never-block-on-the-human.md",
+      "title": {
+        "pl": "Nie blokuj pracy w oczekiwaniu na człowieka",
+        "en": "Never Block on the Human"
+      },
+      "sources": [
+        "skills/principle-never-block-on-the-human/SKILL.md"
+      ]
+    },
+    {
+      "id": "principles/encode-lessons-in-structure",
+      "batch": 2,
+      "section": "principles",
+      "pl": "docs/principles/encode-lessons-in-structure.md",
+      "en": "docs/en/principles/encode-lessons-in-structure.md",
+      "title": {
+        "pl": "Zapisuj wnioski w strukturze",
+        "en": "Encode Lessons in Structure"
+      },
+      "sources": [
+        "skills/principle-encode-lessons-in-structure/SKILL.md"
+      ]
+    },
+    {
+      "id": "skills/index",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/index.md",
+      "en": "docs/en/skills/index.md",
+      "title": {
+        "pl": "Skille narzędziowe",
+        "en": "Tool skills"
+      },
+      "sources": []
+    },
+    {
+      "id": "skills/architect",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/architect.md",
+      "en": "docs/en/skills/architect.md",
+      "title": {
+        "pl": "architect",
+        "en": "architect"
+      },
+      "sources": [
+        "skills/architect/SKILL.md"
+      ],
+      "category": {
+        "id": "design",
+        "pl": "Projektowanie i praca równoległa",
+        "en": "Design and parallel work"
+      }
+    },
+    {
+      "id": "skills/arena",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/arena.md",
+      "en": "docs/en/skills/arena.md",
+      "title": {
+        "pl": "arena",
+        "en": "arena"
+      },
+      "sources": [
+        "skills/arena/SKILL.md"
+      ],
+      "category": {
+        "id": "design",
+        "pl": "Projektowanie i praca równoległa",
+        "en": "Design and parallel work"
+      }
+    },
+    {
+      "id": "skills/automate-me",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/automate-me.md",
+      "en": "docs/en/skills/automate-me.md",
+      "title": {
+        "pl": "automate-me",
+        "en": "automate-me"
+      },
+      "sources": [
+        "skills/automate-me/SKILL.md"
+      ],
+      "category": {
+        "id": "setup",
+        "pl": "Konfiguracja i dostosowanie pstack",
+        "en": "Setting up and customizing pstack"
+      }
+    },
+    {
+      "id": "skills/benchmark-checklist",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/benchmark-checklist.md",
+      "en": "docs/en/skills/benchmark-checklist.md",
+      "title": {
+        "pl": "benchmark-checklist",
+        "en": "benchmark-checklist"
+      },
+      "sources": [
+        "skills/benchmark-checklist/SKILL.md"
+      ],
+      "category": {
+        "id": "review",
+        "pl": "Przegląd i jakość kodu",
+        "en": "Code review and quality"
+      }
+    },
+    {
+      "id": "skills/blast-radius",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/blast-radius.md",
+      "en": "docs/en/skills/blast-radius.md",
+      "title": {
+        "pl": "blast-radius",
+        "en": "blast-radius"
+      },
+      "sources": [
+        "skills/blast-radius/SKILL.md"
+      ],
+      "category": {
+        "id": "review",
+        "pl": "Przegląd i jakość kodu",
+        "en": "Code review and quality"
+      }
+    },
+    {
+      "id": "skills/bro",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/bro.md",
+      "en": "docs/en/skills/bro.md",
+      "title": {
+        "pl": "bro",
+        "en": "bro"
+      },
+      "sources": [
+        "skills/bro/SKILL.md"
+      ],
+      "category": {
+        "id": "writing",
+        "pl": "Pisanie i komunikacja",
+        "en": "Writing and communication"
+      }
+    },
+    {
+      "id": "skills/correct",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/correct.md",
+      "en": "docs/en/skills/correct.md",
+      "title": {
+        "pl": "correct",
+        "en": "correct"
+      },
+      "sources": [
+        "skills/correct/SKILL.md"
+      ],
+      "category": {
+        "id": "setup",
+        "pl": "Konfiguracja i dostosowanie pstack",
+        "en": "Setting up and customizing pstack"
+      }
+    },
+    {
+      "id": "skills/create-formal-verification-skill",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/create-formal-verification-skill.md",
+      "en": "docs/en/skills/create-formal-verification-skill.md",
+      "title": {
+        "pl": "create-formal-verification-skill",
+        "en": "create-formal-verification-skill"
+      },
+      "sources": [
+        "skills/create-formal-verification-skill/SKILL.md"
+      ],
+      "category": {
+        "id": "verify",
+        "pl": "Weryfikacja i ślad decyzji",
+        "en": "Verification and decision trails"
+      }
+    },
+    {
+      "id": "skills/create-verification-skill",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/create-verification-skill.md",
+      "en": "docs/en/skills/create-verification-skill.md",
+      "title": {
+        "pl": "create-verification-skill",
+        "en": "create-verification-skill"
+      },
+      "sources": [
+        "skills/create-verification-skill/SKILL.md",
+        "skills/create-verification-skill/references/feature-map-example/create-note.md",
+        "skills/create-verification-skill/references/feature-map-example/README.md",
+        "skills/create-verification-skill/references/feature-map-example/search.md"
+      ],
+      "category": {
+        "id": "verify",
+        "pl": "Weryfikacja i ślad decyzji",
+        "en": "Verification and decision trails"
+      }
+    },
+    {
+      "id": "skills/figure-it-out",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/figure-it-out.md",
+      "en": "docs/en/skills/figure-it-out.md",
+      "title": {
+        "pl": "figure-it-out",
+        "en": "figure-it-out"
+      },
+      "sources": [
+        "skills/figure-it-out/SKILL.md"
+      ],
+      "category": {
+        "id": "design",
+        "pl": "Projektowanie i praca równoległa",
+        "en": "Design and parallel work"
+      }
+    },
+    {
+      "id": "skills/how",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/how.md",
+      "en": "docs/en/skills/how.md",
+      "title": {
+        "pl": "how",
+        "en": "how"
+      },
+      "sources": [
+        "skills/how/SKILL.md"
+      ],
+      "category": {
+        "id": "understand",
+        "pl": "Zrozumienie kodu i kontekstu",
+        "en": "Understanding code and context"
+      }
+    },
+    {
+      "id": "skills/in-your-own-words",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/in-your-own-words.md",
+      "en": "docs/en/skills/in-your-own-words.md",
+      "title": {
+        "pl": "in-your-own-words",
+        "en": "in-your-own-words"
+      },
+      "sources": [
+        "skills/in-your-own-words/SKILL.md"
+      ],
+      "category": {
+        "id": "frame",
+        "pl": "Formułowanie zadań",
+        "en": "Framing tasks"
+      }
+    },
+    {
+      "id": "skills/interrogate",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/interrogate.md",
+      "en": "docs/en/skills/interrogate.md",
+      "title": {
+        "pl": "interrogate",
+        "en": "interrogate"
+      },
+      "sources": [
+        "skills/interrogate/SKILL.md"
+      ],
+      "category": {
+        "id": "review",
+        "pl": "Przegląd i jakość kodu",
+        "en": "Code review and quality"
+      }
+    },
+    {
+      "id": "skills/ketchup",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/ketchup.md",
+      "en": "docs/en/skills/ketchup.md",
+      "title": {
+        "pl": "ketchup",
+        "en": "ketchup"
+      },
+      "sources": [
+        "skills/ketchup/SKILL.md"
+      ],
+      "category": {
+        "id": "understand",
+        "pl": "Zrozumienie kodu i kontekstu",
+        "en": "Understanding code and context"
+      }
+    },
+    {
+      "id": "skills/ketchup-video",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/ketchup-video.md",
+      "en": "docs/en/skills/ketchup-video.md",
+      "title": {
+        "pl": "ketchup-video",
+        "en": "ketchup-video"
+      },
+      "sources": [
+        "skills/ketchup-video/SKILL.md"
+      ],
+      "category": {
+        "id": "understand",
+        "pl": "Zrozumienie kodu i kontekstu",
+        "en": "Understanding code and context"
+      }
+    },
+    {
+      "id": "skills/maintain-formal-verification-skill",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/maintain-formal-verification-skill.md",
+      "en": "docs/en/skills/maintain-formal-verification-skill.md",
+      "title": {
+        "pl": "maintain-formal-verification-skill",
+        "en": "maintain-formal-verification-skill"
+      },
+      "sources": [
+        "skills/maintain-formal-verification-skill/SKILL.md"
+      ],
+      "category": {
+        "id": "verify",
+        "pl": "Weryfikacja i ślad decyzji",
+        "en": "Verification and decision trails"
+      }
+    },
+    {
+      "id": "skills/maintain-verification-skill",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/maintain-verification-skill.md",
+      "en": "docs/en/skills/maintain-verification-skill.md",
+      "title": {
+        "pl": "maintain-verification-skill",
+        "en": "maintain-verification-skill"
+      },
+      "sources": [
+        "skills/maintain-verification-skill/SKILL.md"
+      ],
+      "category": {
+        "id": "verify",
+        "pl": "Weryfikacja i ślad decyzji",
+        "en": "Verification and decision trails"
+      }
+    },
+    {
+      "id": "skills/make-bot-ui",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/make-bot-ui.md",
+      "en": "docs/en/skills/make-bot-ui.md",
+      "title": {
+        "pl": "make-bot-ui",
+        "en": "make-bot-ui"
+      },
+      "sources": [
+        "skills/make-bot-ui/SKILL.md"
+      ],
+      "category": {
+        "id": "design",
+        "pl": "Projektowanie i praca równoległa",
+        "en": "Design and parallel work"
+      }
+    },
+    {
+      "id": "skills/no-comments",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/no-comments.md",
+      "en": "docs/en/skills/no-comments.md",
+      "title": {
+        "pl": "no-comments",
+        "en": "no-comments"
+      },
+      "sources": [
+        "skills/no-comments/SKILL.md"
+      ],
+      "category": {
+        "id": "review",
+        "pl": "Przegląd i jakość kodu",
+        "en": "Code review and quality"
+      }
+    },
+    {
+      "id": "skills/no-prose",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/no-prose.md",
+      "en": "docs/en/skills/no-prose.md",
+      "title": {
+        "pl": "no-prose",
+        "en": "no-prose"
+      },
+      "sources": [
+        "skills/no-prose/SKILL.md"
+      ],
+      "category": {
+        "id": "setup",
+        "pl": "Konfiguracja i dostosowanie pstack",
+        "en": "Setting up and customizing pstack"
+      }
+    },
+    {
+      "id": "skills/poteto-help",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/poteto-help.md",
+      "en": "docs/en/skills/poteto-help.md",
+      "title": {
+        "pl": "poteto-help",
+        "en": "poteto-help"
+      },
+      "sources": [
+        "skills/poteto-help/SKILL.md",
+        "skills/poteto-help/references/prompting.md",
+        "skills/poteto-help/references/recipes.md"
+      ],
+      "category": {
+        "id": "setup",
+        "pl": "Konfiguracja i dostosowanie pstack",
+        "en": "Setting up and customizing pstack"
+      }
+    },
+    {
+      "id": "skills/recall",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/recall.md",
+      "en": "docs/en/skills/recall.md",
+      "title": {
+        "pl": "recall",
+        "en": "recall"
+      },
+      "sources": [
+        "skills/recall/SKILL.md"
+      ],
+      "category": {
+        "id": "understand",
+        "pl": "Zrozumienie kodu i kontekstu",
+        "en": "Understanding code and context"
+      }
+    },
+    {
+      "id": "skills/reflect",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/reflect.md",
+      "en": "docs/en/skills/reflect.md",
+      "title": {
+        "pl": "reflect",
+        "en": "reflect"
+      },
+      "sources": [
+        "skills/reflect/SKILL.md"
+      ],
+      "category": {
+        "id": "setup",
+        "pl": "Konfiguracja i dostosowanie pstack",
+        "en": "Setting up and customizing pstack"
+      }
+    },
+    {
+      "id": "skills/reframe",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/reframe.md",
+      "en": "docs/en/skills/reframe.md",
+      "title": {
+        "pl": "reframe",
+        "en": "reframe"
+      },
+      "sources": [
+        "skills/reframe/SKILL.md"
+      ],
+      "category": {
+        "id": "frame",
+        "pl": "Formułowanie zadań",
+        "en": "Framing tasks"
+      }
+    },
+    {
+      "id": "skills/setup-pstack",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/setup-pstack.md",
+      "en": "docs/en/skills/setup-pstack.md",
+      "title": {
+        "pl": "setup-pstack",
+        "en": "setup-pstack"
+      },
+      "sources": [
+        "skills/setup-pstack/SKILL.md"
+      ],
+      "category": {
+        "id": "setup",
+        "pl": "Konfiguracja i dostosowanie pstack",
+        "en": "Setting up and customizing pstack"
+      }
+    },
+    {
+      "id": "skills/sharpen",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/sharpen.md",
+      "en": "docs/en/skills/sharpen.md",
+      "title": {
+        "pl": "sharpen",
+        "en": "sharpen"
+      },
+      "sources": [
+        "skills/sharpen/SKILL.md"
+      ],
+      "category": {
+        "id": "frame",
+        "pl": "Formułowanie zadań",
+        "en": "Framing tasks"
+      }
+    },
+    {
+      "id": "skills/show-me-your-work",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/show-me-your-work.md",
+      "en": "docs/en/skills/show-me-your-work.md",
+      "title": {
+        "pl": "show-me-your-work",
+        "en": "show-me-your-work"
+      },
+      "sources": [
+        "skills/show-me-your-work/SKILL.md"
+      ],
+      "category": {
+        "id": "verify",
+        "pl": "Weryfikacja i ślad decyzji",
+        "en": "Verification and decision trails"
+      }
+    },
+    {
+      "id": "skills/statechart",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/statechart.md",
+      "en": "docs/en/skills/statechart.md",
+      "title": {
+        "pl": "statechart",
+        "en": "statechart"
+      },
+      "sources": [
+        "skills/statechart/SKILL.md",
+        "skills/statechart/references/render.md"
+      ],
+      "category": {
+        "id": "verify",
+        "pl": "Weryfikacja i ślad decyzji",
+        "en": "Verification and decision trails"
+      }
+    },
+    {
+      "id": "skills/swarm",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/swarm.md",
+      "en": "docs/en/skills/swarm.md",
+      "title": {
+        "pl": "swarm",
+        "en": "swarm"
+      },
+      "sources": [
+        "skills/swarm/SKILL.md"
+      ],
+      "category": {
+        "id": "design",
+        "pl": "Projektowanie i praca równoległa",
+        "en": "Design and parallel work"
+      }
+    },
+    {
+      "id": "skills/tdd",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/tdd.md",
+      "en": "docs/en/skills/tdd.md",
+      "title": {
+        "pl": "tdd",
+        "en": "tdd"
+      },
+      "sources": [
+        "skills/tdd/SKILL.md"
+      ],
+      "category": {
+        "id": "review",
+        "pl": "Przegląd i jakość kodu",
+        "en": "Code review and quality"
+      }
+    },
+    {
+      "id": "skills/teach",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/teach.md",
+      "en": "docs/en/skills/teach.md",
+      "title": {
+        "pl": "teach",
+        "en": "teach"
+      },
+      "sources": [
+        "skills/teach/SKILL.md"
+      ],
+      "category": {
+        "id": "understand",
+        "pl": "Zrozumienie kodu i kontekstu",
+        "en": "Understanding code and context"
+      }
+    },
+    {
+      "id": "skills/technical-writing",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/technical-writing.md",
+      "en": "docs/en/skills/technical-writing.md",
+      "title": {
+        "pl": "technical-writing",
+        "en": "technical-writing"
+      },
+      "sources": [
+        "skills/technical-writing/SKILL.md"
+      ],
+      "category": {
+        "id": "writing",
+        "pl": "Pisanie i komunikacja",
+        "en": "Writing and communication"
+      }
+    },
+    {
+      "id": "skills/typescript-best-practices",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/typescript-best-practices.md",
+      "en": "docs/en/skills/typescript-best-practices.md",
+      "title": {
+        "pl": "typescript-best-practices",
+        "en": "typescript-best-practices"
+      },
+      "sources": [
+        "skills/typescript-best-practices/SKILL.md",
+        "skills/typescript-best-practices/references/patterns.md"
+      ],
+      "category": {
+        "id": "review",
+        "pl": "Przegląd i jakość kodu",
+        "en": "Code review and quality"
+      }
+    },
+    {
+      "id": "skills/unslop",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/unslop.md",
+      "en": "docs/en/skills/unslop.md",
+      "title": {
+        "pl": "unslop",
+        "en": "unslop"
+      },
+      "sources": [
+        "skills/unslop/SKILL.md"
+      ],
+      "category": {
+        "id": "writing",
+        "pl": "Pisanie i komunikacja",
+        "en": "Writing and communication"
+      }
+    },
+    {
+      "id": "skills/why",
+      "batch": 3,
+      "section": "skills",
+      "pl": "docs/skills/why.md",
+      "en": "docs/en/skills/why.md",
+      "title": {
+        "pl": "why",
+        "en": "why"
+      },
+      "sources": [
+        "skills/why/SKILL.md"
+      ],
+      "category": {
+        "id": "understand",
+        "pl": "Zrozumienie kodu i kontekstu",
+        "en": "Understanding code and context"
+      }
+    }
+  ]
+}
