@@ -1,0 +1,546 @@
+{
+  "playbooks": [
+    {
+      "id": "diagnosis",
+      "pl": "Rozpoznanie i diagnostyka",
+      "en": "Investigation and diagnosis",
+      "items": [
+        {
+          "id": "playbooks/investigation",
+          "pl": "Wyjaśnia działanie kodu lub porównuje rozwiązania bez wprowadzania zmian.",
+          "en": "Explains how code works or compares options without making changes."
+        },
+        {
+          "id": "playbooks/runtime-forensics",
+          "pl": "Diagnozuje problem na podstawie danych pobranych z uruchomionego procesu.",
+          "en": "Diagnoses a problem from data collected from a running process."
+        },
+        {
+          "id": "playbooks/trace-forensics",
+          "pl": "Analizuje wcześniej zapisany profil, ślad wykonania lub zrzut pamięci.",
+          "en": "Analyzes a previously captured profile, execution trace, or memory dump."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "pl": "Tworzenie i zmienianie kodu",
+      "en": "Building and changing code",
+      "items": [
+        {
+          "id": "playbooks/bug-fix",
+          "pl": "Odtwarza błąd, znajduje jego przyczynę źródłową i weryfikuje najmniejszą poprawkę.",
+          "en": "Reproduces a bug, finds its root cause, and verifies the smallest fix."
+        },
+        {
+          "id": "playbooks/feature",
+          "pl": "Projektuje, implementuje i weryfikuje nową funkcjonalność.",
+          "en": "Designs, implements, and verifies a new feature."
+        },
+        {
+          "id": "playbooks/refactoring",
+          "pl": "Upraszcza strukturę kodu, zachowując jego dotychczasowe zachowanie.",
+          "en": "Simplifies code structure while preserving existing behavior."
+        },
+        {
+          "id": "playbooks/prototype",
+          "pl": "Rozstrzyga decyzję projektową za pomocą szybkich, jednorazowych prototypów.",
+          "en": "Resolves a design decision with quick, throwaway prototypes."
+        },
+        {
+          "id": "playbooks/visual-parity",
+          "pl": "Przenosi komponenty interfejsu, zachowując wygląd identyczny co do piksela.",
+          "en": "Migrates interface components while keeping their appearance pixel-identical."
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "pl": "Wydajność",
+      "en": "Performance",
+      "items": [
+        {
+          "id": "playbooks/perf-issue",
+          "pl": "Usuwa jednorazowy problem z wydajnością na podstawie pomiarów przed zmianą i po niej.",
+          "en": "Fixes a one-off performance problem based on measurements before and after the change."
+        },
+        {
+          "id": "playbooks/hillclimb",
+          "pl": "Stopniowo poprawia jeden wskaźnik, zachowując tylko zmiany potwierdzone pomiarem.",
+          "en": "Iteratively improves one metric, keeping only changes confirmed by measurement."
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "pl": "Skille i ewaluacja",
+      "en": "Skills and evaluation",
+      "items": [
+        {
+          "id": "playbooks/authoring-a-skill",
+          "pl": "Tworzy lub zmienia skill i sprawdza jego metadane, pliki oraz odnośniki.",
+          "en": "Creates or modifies a skill and checks its metadata, files, and links."
+        },
+        {
+          "id": "playbooks/eval",
+          "pl": "Porównuje warianty pracy agentów w ślepej ewaluacji z ustalonymi wcześniej kryteriami.",
+          "en": "Compares variants of agent behavior in a blinded eval with predefined criteria."
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "pl": "Pull requesty i dostarczanie zmian",
+      "en": "Pull requests and delivery",
+      "items": [
+        {
+          "id": "playbooks/opening-a-pr",
+          "pl": "Porządkuje commity i otwiera PR gotowy do przeglądu, z krótkim opisem zmian.",
+          "en": "Organizes commits and opens a PR ready for review, with a short description."
+        },
+        {
+          "id": "playbooks/babysit",
+          "pl": "Obsługuje uwagi z przeglądu i błędy CI, doprowadzając PR do gotowości do scalenia.",
+          "en": "Handles review comments and CI failures to bring a PR to merge readiness."
+        },
+        {
+          "id": "playbooks/shipping",
+          "pl": "Scala od dołu stosu tylko te PR, które niezależny agent zweryfikował w działaniu.",
+          "en": "Merges, from the bottom of a stack, only PRs that an independent agent verified by running them."
+        }
+      ]
+    },
+    {
+      "id": "autonomy",
+      "pl": "Planowanie i praca autonomiczna",
+      "en": "Planning and autonomous work",
+      "items": [
+        {
+          "id": "playbooks/multi-phase-plan",
+          "pl": "Przygotowuje plan podzielony na zależne od siebie PR i czeka na zgodę operatora.",
+          "en": "Prepares a plan divided into PRs with dependencies and waits for the operator's approval."
+        },
+        {
+          "id": "playbooks/autonomous-run",
+          "pl": "Prowadzi pracę w pętli bez nadzoru aż do spełnienia sprawdzalnego warunku zakończenia.",
+          "en": "Runs an unattended loop until a checkable exit condition is met."
+        },
+        {
+          "id": "playbooks/autopilot-full",
+          "pl": "Równolegle realizuje, niezależnie weryfikuje i scala kolejkę osobnych PR.",
+          "en": "Builds, independently verifies, and merges a queue of separate PRs in parallel."
+        },
+        {
+          "id": "playbooks/autopilot-stack",
+          "pl": "Przygotowuje zweryfikowane PR, także ułożone w stos, i przekazuje je operatorowi bez scalania.",
+          "en": "Prepares verified PRs, including stacked ones, and hands them to the operator without merging."
+        }
+      ]
+    },
+    {
+      "id": "sessions",
+      "pl": "Sesje i porządkowanie środowiska",
+      "en": "Sessions and cleanup",
+      "items": [
+        {
+          "id": "playbooks/session-pickup",
+          "pl": "Wznawia wcześniejszą pracę na podstawie rozmowy, gałęzi i zapisanych decyzji.",
+          "en": "Resumes earlier work from a conversation, a branch, and recorded decisions."
+        },
+        {
+          "id": "playbooks/pause-safely",
+          "pl": "Wstrzymuje pracę na wyraźne polecenie i zapisuje stan potrzebny do jej wznowienia.",
+          "en": "Pauses work on explicit request and saves the state needed to resume it."
+        },
+        {
+          "id": "playbooks/worktree-cleanup",
+          "pl": "Odzyskuje miejsce na dysku, chroniąc używane worktree i zmiany niezapisane w commitach.",
+          "en": "Reclaims disk space while protecting worktrees in use and uncommitted changes."
+        }
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "id": "core",
+      "pl": "Podstawowe",
+      "en": "Core",
+      "items": [
+        {
+          "id": "principles/laziness-protocol",
+          "pl": "Wybieraj usuwanie zbędnych elementów i najmniejszą zmianę, która rozwiązuje problem.",
+          "en": "Prefer deletion and the smallest change that solves the problem."
+        },
+        {
+          "id": "principles/foundational-thinking",
+          "pl": "Przed napisaniem logiki ustal podstawowe typy, struktury danych i kolejność prac.",
+          "en": "Settle core types, data structures, and the order of work before writing logic."
+        },
+        {
+          "id": "principles/redesign-from-first-principles",
+          "pl": "Włączaj nowe wymaganie tak, jakby było podstawowym założeniem od początku.",
+          "en": "Integrate a new requirement as if it had been a foundational assumption from the start."
+        },
+        {
+          "id": "principles/attack-the-premise",
+          "pl": "Po kilku nieudanych poprawkach sprawdź bezpośrednio założenie, które je łączy.",
+          "en": "After several failed fixes, directly test the premise they share."
+        },
+        {
+          "id": "principles/subtract-before-you-add",
+          "pl": "Usuń martwy kod i zbędne elementy, zanim zaczniesz dodawać nowe.",
+          "en": "Remove dead code and unnecessary elements before adding anything new."
+        },
+        {
+          "id": "principles/minimize-reader-load",
+          "pl": "Ograniczaj liczbę warstw i ukryty stan, aby ułatwić czytanie kodu.",
+          "en": "Reduce layers and hidden state to make code easier to read."
+        },
+        {
+          "id": "principles/outcome-oriented-execution",
+          "pl": "Prowadź planowaną migrację do docelowej architektury bez trwałych rozwiązań przejściowych.",
+          "en": "Drive a planned migration to the target architecture without lasting transitional solutions."
+        },
+        {
+          "id": "principles/experience-first",
+          "pl": "Wybieraj lepsze doświadczenie użytkownika zamiast wygody implementacji.",
+          "en": "Choose a better user experience over implementation convenience."
+        },
+        {
+          "id": "principles/exhaust-the-design-space",
+          "pl": "Przed nietypową decyzją zbuduj i porównaj dwa lub trzy konkurencyjne prototypy.",
+          "en": "Before a novel decision, build and compare two or three competing prototypes."
+        },
+        {
+          "id": "principles/build-the-lever",
+          "pl": "Buduj małe narzędzia, które wykonują pracę lub dowodzą jej poprawności.",
+          "en": "Build small tools that perform the work or prove it is correct."
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "pl": "Architektura",
+      "en": "Architecture",
+      "items": [
+        {
+          "id": "principles/model-the-domain",
+          "pl": "Zapisuj wiedzę o dziedzinie w strukturach danych zamiast w rozproszonych warunkach.",
+          "en": "Encode domain knowledge in data structures instead of scattered conditionals."
+        },
+        {
+          "id": "principles/boundary-discipline",
+          "pl": "Sprawdzaj dane na granicach systemu, a logikę biznesową utrzymuj w czystych funkcjach.",
+          "en": "Validate data at system boundaries and keep business logic in pure functions."
+        },
+        {
+          "id": "principles/type-system-discipline",
+          "pl": "Projektuj typy tak, aby kompilator odrzucał niedozwolone stany i niedopasowane wartości.",
+          "en": "Design types so the compiler rejects illegal states and mismatched values."
+        },
+        {
+          "id": "principles/make-operations-idempotent",
+          "pl": "Projektuj operacje, które po awarii lub ponowieniu doprowadzają do tego samego stanu.",
+          "en": "Design operations that reach the same state after a crash or a retry."
+        },
+        {
+          "id": "principles/migrate-callers-then-delete-legacy-apis",
+          "pl": "Przenieś wszystkie wywołania na nowe wewnętrzne API i usuń stare w jednej serii zmian.",
+          "en": "Move all callers to the new internal API and delete the old one in the same wave."
+        },
+        {
+          "id": "principles/separate-before-serializing-shared-state",
+          "pl": "Przydzielaj równoległym zadaniom osobne miejsca zapisu, zanim rozważysz blokady.",
+          "en": "Give parallel tasks separate places to write before considering locks."
+        }
+      ]
+    },
+    {
+      "id": "verification",
+      "pl": "Weryfikacja",
+      "en": "Verification",
+      "items": [
+        {
+          "id": "principles/prove-it-works",
+          "pl": "Przed ogłoszeniem ukończenia sprawdź rzeczywisty wynik, a nie jego zamiennik.",
+          "en": "Before declaring work done, check the real result rather than a proxy."
+        },
+        {
+          "id": "principles/fix-root-causes",
+          "pl": "Naprawiaj pierwsze miejsce, w którym system zadziałał nieprawidłowo, a nie objaw.",
+          "en": "Fix the first place where the system went wrong, not the symptom."
+        },
+        {
+          "id": "principles/sequence-verifiable-units",
+          "pl": "Dziel pracę na małe części i sprawdzaj każdą przed rozpoczęciem następnej.",
+          "en": "Break work into small units and check each one before starting the next."
+        },
+        {
+          "id": "principles/test-behavior-not-implementation",
+          "pl": "Testuj obserwowalne zachowanie kodu, a nie szczegóły jego implementacji.",
+          "en": "Test the observable behavior of code, not the details of its implementation."
+        },
+        {
+          "id": "principles/explain-the-number",
+          "pl": "Wyjaśnij, co ogranicza zmierzony wynik i dlaczego pomiar jest wiarygodny.",
+          "en": "Explain what limits a measured result and why the measurement is reliable."
+        }
+      ]
+    },
+    {
+      "id": "delegation",
+      "pl": "Delegowanie",
+      "en": "Delegation",
+      "items": [
+        {
+          "id": "principles/guard-the-context-window",
+          "pl": "Przekazuj obszerne materiały subagentom, a w głównej rozmowie zachowuj podsumowania.",
+          "en": "Send large amounts of material to subagents and keep summaries in the main conversation."
+        },
+        {
+          "id": "principles/never-block-on-the-human",
+          "pl": "Podejmuj odwracalne decyzje samodzielnie i przedstawiaj człowiekowi wynik.",
+          "en": "Make reversible decisions independently and present the result to the human."
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "pl": "Meta",
+      "en": "Meta",
+      "items": [
+        {
+          "id": "principles/encode-lessons-in-structure",
+          "pl": "Zamieniaj powtarzające się instrukcje w automatyczne kontrole lub skrypty.",
+          "en": "Turn repeated instructions into automated checks or scripts."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "understand",
+      "pl": "Zrozumienie kodu i kontekstu",
+      "en": "Understanding code and context",
+      "items": [
+        {
+          "id": "skills/how",
+          "pl": "Wyjaśnia architekturę i działanie podsystemu oraz wskazuje, gdzie umieścić nowy kod.",
+          "en": "Explains a subsystem's architecture and behavior and where new code should live."
+        },
+        {
+          "id": "skills/why",
+          "pl": "Odtwarza uzasadnienie decyzji projektowych na podstawie commitów, dyskusji w PR i innych zapisów.",
+          "en": "Reconstructs the rationale behind design decisions from commits, PR discussions, and other records."
+        },
+        {
+          "id": "skills/teach",
+          "pl": "Łączy ustalenia how i why w proste wyjaśnienie dostosowane do tempa rozmówcy.",
+          "en": "Combines findings from how and why into a plain explanation at the reader's pace."
+        },
+        {
+          "id": "skills/recall",
+          "pl": "Odtwarza kontekst ostatnich prac z historii czatów, bieżącego stanu i wspólnych zapisów.",
+          "en": "Reconstructs recent working context from chat history, live state, and shared records."
+        },
+        {
+          "id": "skills/ketchup",
+          "pl": "Podsumowuje zmiany na bieżącym czacie i wymienia wszystkie decyzje czekające na użytkownika.",
+          "en": "Summarizes changes in the current chat and lists every decision waiting on the user."
+        },
+        {
+          "id": "skills/ketchup-video",
+          "pl": "Przedstawia te same zmiany w krótkim filmie ze slajdami i napisami.",
+          "en": "Presents the same changes in a short subtitled video of slides."
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "pl": "Formułowanie zadań",
+      "en": "Framing tasks",
+      "items": [
+        {
+          "id": "skills/in-your-own-words",
+          "pl": "Sprawdza, jak agent rozumie cele użytkownika i problem do rozwiązania.",
+          "en": "Checks how the agent understands the user's goals and the problem to solve."
+        },
+        {
+          "id": "skills/sharpen",
+          "pl": "Pogłębia zadanie bez zwiększania jego zakresu i przepisuje prompt.",
+          "en": "Makes a task deeper without making it bigger and rewrites the prompt."
+        },
+        {
+          "id": "skills/reframe",
+          "pl": "Uczy specjalistycznych pojęć opisujących budowane rozwiązanie i przepisuje jego opis.",
+          "en": "Teaches expert terms for what is being built and rewrites its description."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "pl": "Projektowanie i praca równoległa",
+      "en": "Design and parallel work",
+      "items": [
+        {
+          "id": "skills/architect",
+          "pl": "Ustala typy, sygnatury i granice modułów przed napisaniem kodu.",
+          "en": "Settles types, signatures, and module boundaries before writing code."
+        },
+        {
+          "id": "skills/arena",
+          "pl": "Porównuje konkurencyjne rozwiązania i łączy ich najlepsze elementy w jeden wynik.",
+          "en": "Compares competing solutions and combines their best parts into one result."
+        },
+        {
+          "id": "skills/swarm",
+          "pl": "Rozdziela pracę między równoległych agentów i zwraca jeden zbiorczy raport.",
+          "en": "Distributes work among parallel agents and returns one consolidated report."
+        },
+        {
+          "id": "skills/figure-it-out",
+          "pl": "Projektuje proces pracy z dziennikiem decyzji dla zadań, do których nie pasuje żaden playbook.",
+          "en": "Designs an auditable workflow for tasks that match no existing playbook."
+        },
+        {
+          "id": "skills/make-bot-ui",
+          "pl": "Buduje stronę, której przyciski uruchamiają Grok Bota przez webhook.",
+          "en": "Builds a page whose buttons wake a Grok Bot through a webhook."
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "pl": "Przegląd i jakość kodu",
+      "en": "Code review and quality",
+      "items": [
+        {
+          "id": "skills/tdd",
+          "pl": "Naprawia błąd za pomocą testu, który przed poprawką kończy się niepowodzeniem, a po niej przechodzi.",
+          "en": "Fixes a bug with a test that fails before the fix and passes after it."
+        },
+        {
+          "id": "skills/interrogate",
+          "pl": "Zleca kilku agentom próbę zepsucia zmiany i zachowuje tylko ustalenia potwierdzone uruchomieniem.",
+          "en": "Has several agents try to break a change and keeps only findings proven by a run."
+        },
+        {
+          "id": "skills/blast-radius",
+          "pl": "Ustala, co zmiana może zepsuć poza diffem, i dowodzi jej bezpieczeństwa na rzeczywistym kodzie.",
+          "en": "Finds what a change could break outside the diff and proves its safety with real code."
+        },
+        {
+          "id": "skills/typescript-best-practices",
+          "pl": "Stosuje zasady bezpiecznego modelowania typów i walidacji danych w TypeScript.",
+          "en": "Applies rules for safe type modeling and data validation in TypeScript."
+        },
+        {
+          "id": "skills/no-comments",
+          "pl": "Porządkuje komentarze z pomocą Comment Sicko i usuwa przyczyny ich powstawania.",
+          "en": "Cleans up comments with Comment Sicko and removes the causes behind them."
+        },
+        {
+          "id": "skills/benchmark-checklist",
+          "pl": "Sprawdza wiarygodność pomiaru wydajności przed zaraportowaniem wyniku.",
+          "en": "Checks the reliability of a performance measurement before the result is reported."
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "pl": "Weryfikacja i ślad decyzji",
+      "en": "Verification and decision trails",
+      "items": [
+        {
+          "id": "skills/create-verification-skill",
+          "pl": "Tworzy skill, który steruje rzeczywistą aplikacją tak jak użytkownik i zbiera dowody.",
+          "en": "Creates a skill that drives the real application as a user would and captures evidence."
+        },
+        {
+          "id": "skills/maintain-verification-skill",
+          "pl": "Utrzymuje zgodność skilla weryfikacyjnego i mapy funkcji z działaniem aplikacji.",
+          "en": "Keeps a verification skill and its feature map consistent with the application."
+        },
+        {
+          "id": "skills/create-formal-verification-skill",
+          "pl": "Tworzy skill weryfikacji formalnej dla właściwości, do których testy rzadko docierają.",
+          "en": "Creates a formal verification skill for properties that tests rarely reach."
+        },
+        {
+          "id": "skills/maintain-formal-verification-skill",
+          "pl": "Aktualizuje weryfikację formalną po zmianach kodu i odróżnia nieaktualny model od błędu.",
+          "en": "Updates formal verification after code changes and distinguishes an outdated model from a bug."
+        },
+        {
+          "id": "skills/statechart",
+          "pl": "Sprawdza modele TLA+ i dowody Lean 4 oraz rysuje je jako diagramy.",
+          "en": "Checks TLA+ models and Lean 4 proofs and draws them as charts."
+        },
+        {
+          "id": "skills/show-me-your-work",
+          "pl": "Prowadzi dziennik decyzji z dowodami i poddaje go przeglądowi przez inny model.",
+          "en": "Keeps a decision log with evidence and has another model review it."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "pl": "Pisanie i komunikacja",
+      "en": "Writing and communication",
+      "items": [
+        {
+          "id": "skills/technical-writing",
+          "pl": "Określa standard pisania dokumentacji, opisów PR i komunikatów commitów.",
+          "en": "Defines a standard for writing documentation, PR descriptions, and commit messages."
+        },
+        {
+          "id": "skills/unslop",
+          "pl": "Usuwa z tekstu charakterystyczne wzorce pisania przez AI.",
+          "en": "Removes characteristic AI writing patterns from text."
+        },
+        {
+          "id": "skills/bro",
+          "pl": "Formułuje ponownie ostatnią wiadomość prostym językiem, bez żargonu.",
+          "en": "Restates the last message in plain language without jargon."
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "pl": "Konfiguracja i dostosowanie pstack",
+      "en": "Setting up and customizing pstack",
+      "items": [
+        {
+          "id": "skills/setup-pstack",
+          "pl": "Konfiguruje modele i budżet rozumowania dla poszczególnych ról w pstack.",
+          "en": "Configures models and the reasoning budget for each role in pstack."
+        },
+        {
+          "id": "skills/poteto-help",
+          "pl": "Odpowiada na pytania o pstack i podaje gotowy prompt bez rozpoczynania pracy.",
+          "en": "Answers questions about pstack and provides a ready prompt without starting work."
+        },
+        {
+          "id": "skills/automate-me",
+          "pl": "Zamienia zwyczaje pracy użytkownika w osobisty skill trybu.",
+          "en": "Turns the user's working habits into a personal mode skill."
+        },
+        {
+          "id": "skills/reflect",
+          "pl": "Zamienia trwałe wnioski z rozmowy w propozycje zmian istniejących skilli.",
+          "en": "Turns durable lessons from a conversation into proposed edits to existing skills."
+        },
+        {
+          "id": "skills/correct",
+          "pl": "Uniemożliwia powtarzanie błędów agentów za pomocą architektury, typów i automatycznych kontroli.",
+          "en": "Prevents repeated agent mistakes through architecture, types, and automated checks."
+        },
+        {
+          "id": "skills/no-prose",
+          "pl": "Zastępuje tekstowe instrukcje dla agentów automatycznymi kontrolami i usuwa zbędny tekst.",
+          "en": "Replaces written agent instructions with automated checks and removes unnecessary text."
+        }
+      ]
+    }
+  ]
+}
