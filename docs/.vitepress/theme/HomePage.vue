@@ -40,7 +40,7 @@ const t = computed(() => en.value ? {
   secLead: 'The complete guide to pstack 0.15.51, in Polish and English. Start with the introduction or go straight to the section you need.',
   sections: [
     { title: 'Introduction', text: 'What pstack is, how to read this guide, and where to begin.', tag: '2 articles', to: '/intro/what-is-pstack' },
-    { title: 'Code Quality', text: 'What problem do you want to solve? Paths from a daily coding symptom to a deterministic CI gate and the right playbook.', tag: '3 articles', to: '/quality/' },
+    { title: 'Code Quality', text: 'What problem do you want to solve? Paths from a daily coding symptom to a deterministic CI gate and the right playbook.', tag: '7 articles', to: '/quality/' },
     { title: 'Architecture', text: 'The file structure, four layers, task lifecycle, entry points, and agents.', tag: 'Architecture', to: '/structure/architecture' },
     { title: 'Playbooks', text: 'Step-by-step workflows for features, bug fixes, refactoring, reviews, and shipping.', tag: '22 playbooks', to: '/playbooks/' },
     { title: 'Principles', text: 'Short engineering rules that agents cite when explaining their decisions.', tag: '24 principles', to: '/principles/' },
@@ -86,7 +86,7 @@ const t = computed(() => en.value ? {
   secLead: 'Pełny przewodnik po pstack 0.15.51 po polsku i angielsku. Zacznij od wprowadzenia lub przejdź od razu do potrzebnej części.',
   sections: [
     { title: 'Wprowadzenie', text: 'Czym jest pstack, jak czytać ten przewodnik i od czego zacząć.', tag: '2 artykuły', to: '/intro/what-is-pstack' },
-    { title: 'Inżynieria jakości', text: 'Jaki problem chcesz rozwiązać? Ścieżki od objawu w kodzie do deterministycznej kontroli CI i właściwego playbooka.', tag: '3 artykuły', to: '/quality/' },
+    { title: 'Inżynieria jakości', text: 'Jaki problem chcesz rozwiązać? Ścieżki od objawu w kodzie do deterministycznej kontroli CI i właściwego playbooka.', tag: '7 artykułów', to: '/quality/' },
     { title: 'Architektura', text: 'Struktura plików, cztery warstwy, przebieg zadania, punkty wejścia i agenci.', tag: 'Architektura', to: '/structure/architecture' },
     { title: 'Playbooki', text: 'Procesy krok po kroku: nowe funkcje, naprawa błędów, refaktoryzacja, przeglądy i wdrażanie zmian.', tag: '22 playbooki', to: '/playbooks/' },
     { title: 'Zasady', text: 'Krótkie reguły inżynieryjne, na które agenci powołują się przy wyjaśnianiu swoich decyzji.', tag: '24 zasady', to: '/principles/' },

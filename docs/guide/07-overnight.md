@@ -13,6 +13,9 @@ description: "Praca bez nadzoru"
 
 **Co daje w praktyce.** Agent pracuje w odizolowanym środowisku, zachowuje tylko zmiany potwierdzone weryfikacją i zapisuje każdą decyzję. Rano przeglądasz dziennik decyzji zamiast odtwarzać całą noc pracy.
 
+
+**Dlaczego i jaki jest koszt.** Przed uruchomieniem pętli nocnej sprawdź zasady izolacji (sandbox) i model zagrożeń w [Ekonomia, kontr-dane i bezpieczeństwo](/quality/limits-and-safety).
+
 </GuideBox>
 
 ## Tłumaczenie

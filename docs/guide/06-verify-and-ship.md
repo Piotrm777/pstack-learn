@@ -13,6 +13,9 @@ description: "Weryfikacja i dostarczanie zmian"
 
 **Co daje w praktyce.** Agent sam przeprowadza powtarzalne kontrole i przedstawia artefakty, które możesz obejrzeć. Nie musisz ręcznie sprawdzać każdego wyniku, a scalanie opiera się na niezależnej weryfikacji.
 
+
+**Dlaczego i jaki jest koszt.** Konkretny szablon pakietu dowodowego, test własnościowy i bramkę CI dla dużych PR znajdziesz w [Przegląd dowodów zamiast przeglądu kodu](/quality/evidence-review#sciezka-4-przeglad-dowodow).
+
 </GuideBox>
 
 ## Tłumaczenie

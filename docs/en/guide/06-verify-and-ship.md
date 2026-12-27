@@ -13,6 +13,9 @@ description: "Verify the result and open a PR"
 
 **In practice.** The agent runs repeatable checks itself and presents artifacts you can inspect. You do not have to check every result manually, and merging relies on independent verification.
 
+
+**Why and at what cost.** See a concrete PR evidence package, property-based test, and CI gate in [Review evidence, not raw diffs](/en/quality/evidence-review#path-4-evidence-review).
+
 </GuideBox>
 
 ## Original documentation

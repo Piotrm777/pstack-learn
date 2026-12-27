@@ -15,6 +15,9 @@ description: "The statechart tool skill from pstack 0.15.51 — a short guide an
 
 **What it gives you.** Charts and a report identifying broken rules or unproven parts of a proof. The agent then replays each bug path of a model that describes code against the real code.
 
+
+**Why and at what cost.** See the practical boundaries of TLA+ and Lean 4 proofs (spec conformance vs. product bugs) in [Economics, counter-evidence, and safety](/en/quality/limits-and-safety).
+
 </GuideBox>
 
 ## Original documentation

@@ -15,6 +15,9 @@ description: "Skill narzędziowy create-verification-skill z pstack 0.15.51 — 
 
 **Co daje w praktyce.** Skill w katalogu `.cursor/skills/verify-<app>/` wraz z mapą funkcji aplikacji. Zanim agent go przekaże, wykonuje całą instrukcję od uruchomienia do sprzątania.
 
+
+**Dlaczego i jaki jest koszt.** Jak włączyć skill weryfikacyjny w pakiet dowodowy pull requesta pokazuje [Przegląd dowodów zamiast przeglądu kodu](/quality/evidence-review#sciezka-4-przeglad-dowodow).
+
 </GuideBox>
 
 ## Tłumaczenie

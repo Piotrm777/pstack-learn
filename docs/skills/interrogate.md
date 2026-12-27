@@ -15,6 +15,9 @@ description: "Skill narzędziowy interrogate z pstack 0.15.51 — omówienie, pe
 
 **Co daje w praktyce.** Raport zawiera tylko problemy potwierdzone uruchomieniem kodu. Skill nie wprowadza poprawek, więc decyzja o dalszych działaniach pozostaje po stronie użytkownika lub agenta prowadzącego.
 
+
+**Dlaczego i jaki jest koszt.** Pomiar Zacha Lloyda (+140% kosztu przy +7,5% jakości) i progi opłacalności przeglądu adwersarialnego opisuje [Ekonomia, kontr-dane i bezpieczeństwo](/quality/limits-and-safety).
+
 </GuideBox>
 
 ## Tłumaczenie

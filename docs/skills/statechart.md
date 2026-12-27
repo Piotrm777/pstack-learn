@@ -15,6 +15,9 @@ description: "Skill narzędziowy statechart z pstack 0.15.51 — omówienie, pe�
 
 **Co daje w praktyce.** Diagramy i raport wskazujący naruszone reguły lub nieudowodnione fragmenty dowodu. Każdą ścieżkę błędu modelu opisującego kod agent odtwarza następnie na rzeczywistym kodzie.
 
+
+**Dlaczego i jaki jest koszt.** Realne granice dowodów TLA+ i Lean 4 (zgodność ze specyfikacją vs brak błędów w produkcie) omawia [Ekonomia, kontr-dane i bezpieczeństwo](/quality/limits-and-safety).
+
 </GuideBox>
 
 ## Tłumaczenie

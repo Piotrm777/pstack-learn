@@ -13,6 +13,9 @@ description: "Budowanie i porządkowanie kodu"
 
 **Co daje w praktyce.** W prompcie podajesz obserwacje i ograniczenia, a playbook dodaje wymagane kontrole. Do przeglądu trafia diff bez zbędnych komentarzy, nieuzasadnionych zabezpieczeń i zmian niezwiązanych z zadaniem.
 
+
+**Dlaczego i jaki jest koszt.** Dlaczego czysty kod i reguły lintera zatrzymują slop lepiej niż dłuższe prompty wyjaśnia [Odwrócona piramida zaufania](/quality/trust-pyramid).
+
 </GuideBox>
 
 ## Tłumaczenie

@@ -15,6 +15,9 @@ description: "Playbook Refactoring z pstack 0.15.51 — omówienie, pełne tłum
 
 **Co daje w praktyce.** Przed przeniesieniem czegokolwiek agent zapisuje obecne zachowanie w testach. Następnie usuwa zbędny kod, wprowadza nową strukturę małymi krokami i wycofuje zmianę, jeśli nie ułatwia ona czytania kodu.
 
+
+**Dlaczego i jaki jest koszt.** Jak połączyć porządkowanie kodu z regułami architektury egzekwowanymi przez CI pokazuje [Odwrócona piramida zaufania](/quality/trust-pyramid).
+
 </GuideBox>
 
 ## Tłumaczenie

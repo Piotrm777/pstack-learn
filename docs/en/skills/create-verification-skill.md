@@ -15,6 +15,9 @@ description: "The create-verification-skill tool skill from pstack 0.15.51 — a
 
 **What it gives you.** A skill in `.cursor/skills/verify-<app>/` together with a map of the application's features. Before handing it over, the agent runs the entire instructions from launch to cleanup.
 
+
+**Why and at what cost.** See how to wire a verification skill into a PR evidence package in [Review evidence, not raw diffs](/en/quality/evidence-review#path-4-evidence-review).
+
 </GuideBox>
 
 ## Original documentation

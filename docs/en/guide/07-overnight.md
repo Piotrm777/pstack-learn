@@ -13,6 +13,9 @@ description: "Run work while you sleep"
 
 **In practice.** The agent works in an isolated environment, keeps only changes confirmed by verification, and records every decision. In the morning, you review the decision log instead of reconstructing the whole night.
 
+
+**Why and at what cost.** Before running autonomous overnight loops, review sandboxing and the threat model in [Economics, counter-evidence, and safety](/en/quality/limits-and-safety).
+
 </GuideBox>
 
 ## Original documentation

@@ -13,6 +13,9 @@ description: "Build the change and clean the diff"
 
 **In practice.** Your prompt states observations and constraints, and the playbook adds the required checks. Reviewers receive a diff without unnecessary comments, unsupported guards, or unrelated changes.
 
+
+**Why and at what cost.** See why clean code and lint rules stop slop better than longer prompts in [The inverted pyramid of trust](/en/quality/trust-pyramid).
+
 </GuideBox>
 
 ## Original documentation

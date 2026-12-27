@@ -15,6 +15,9 @@ description: "The Refactoring playbook from pstack 0.15.51 — a short guide and
 
 **What it gives you.** Before moving anything, the agent captures the current behavior in tests. It then removes unnecessary code, introduces the new structure in small steps, and reverts the change if it does not make the code easier to read.
 
+
+**Why and at what cost.** See how to pair refactoring with CI-enforced architecture boundaries in [The inverted pyramid of trust](/en/quality/trust-pyramid).
+
 </GuideBox>
 
 ## Original documentation

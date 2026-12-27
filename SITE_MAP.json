@@ -8,7 +8,7 @@
     "3": "Skille narzędziowe"
   },
   "counts": {
-    "totalPages": 118,
+    "totalPages": 122,
     "totalLocalizedPages": 230,
     "byBatch": {
       "0": {
@@ -28,8 +28,8 @@
         "localizedPages": 72
       }
     },
-    "localizedPages": 236,
-    "quality": 3
+    "localizedPages": 244,
+    "quality": 7
   },
   "pages": [
     {
@@ -81,6 +81,18 @@
       "sources": []
     },
     {
+      "id": "quality/trust-pyramid",
+      "section": "quality",
+      "batch": 6,
+      "pl": "docs/quality/trust-pyramid.md",
+      "en": "docs/en/quality/trust-pyramid.md",
+      "title": {
+        "pl": "Odwrócona piramida zaufania",
+        "en": "The inverted pyramid of trust"
+      },
+      "sources": []
+    },
+    {
       "id": "quality/root-cause",
       "section": "quality",
       "batch": 5,
@@ -101,6 +113,42 @@
       "title": {
         "pl": "Zamień zasady w kontrole",
         "en": "Turn rules into deterministic gates"
+      },
+      "sources": []
+    },
+    {
+      "id": "quality/evidence-review",
+      "section": "quality",
+      "batch": 6,
+      "pl": "docs/quality/evidence-review.md",
+      "en": "docs/en/quality/evidence-review.md",
+      "title": {
+        "pl": "Przegląd dowodów zamiast przeglądu kodu",
+        "en": "Review evidence, not raw diffs"
+      },
+      "sources": []
+    },
+    {
+      "id": "quality/limits-and-safety",
+      "section": "quality",
+      "batch": 6,
+      "pl": "docs/quality/limits-and-safety.md",
+      "en": "docs/en/quality/limits-and-safety.md",
+      "title": {
+        "pl": "Ekonomia, kontr-dane i bezpieczeństwo",
+        "en": "Economics, counter-evidence, and safety"
+      },
+      "sources": []
+    },
+    {
+      "id": "quality/sources",
+      "section": "quality",
+      "batch": 6,
+      "pl": "docs/quality/sources.md",
+      "en": "docs/en/quality/sources.md",
+      "title": {
+        "pl": "Źródła pierwotne i kontekst",
+        "en": "Primary sources and context"
       },
       "sources": []
     },

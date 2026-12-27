@@ -15,6 +15,9 @@ description: "The interrogate tool skill from pstack 0.15.51 — a short guide a
 
 **What it gives you.** A report containing only problems proven by running code. The skill does not apply fixes, leaving the next steps to the user or the leading agent.
 
+
+**Why and at what cost.** See Zach Lloyd’s benchmark (+140% cost for +7.5% quality) and when adversarial review pays off in [Economics, counter-evidence, and safety](/en/quality/limits-and-safety).
+
 </GuideBox>
 
 ## Original documentation

@@ -38,8 +38,8 @@ def norm(s):
     return s.replace("\r\n", "\n").strip()
 
 batch = list(m["pages"])
-if len(batch) != 118:
-    err(f"Expected 118 pages in SITE_MAP.json, found {len(batch)}")
+if len(batch) != 122:
+    err(f"Expected 122 pages in SITE_MAP.json, found {len(batch)}")
 counts = Counter()
 placeholder = re.compile(r"\b(?:TODO|TBD|FIXME|PLACEHOLDER|Placeholder|placeholder)\b|(?i:lorem ipsum)|\[\[copy-code-|@@[a-z-]+")
 
