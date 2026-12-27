@@ -15,6 +15,9 @@ description: "Zasada Encode Lessons in Structure z pstack 0.15.51 — omówienie
 
 **Co daje w praktyce.** Jeśli programiści regularnie zapominają dodać opis do nowego pola konfiguracji, projekt może automatycznie odrzucać taką konfigurację podczas kontroli zamiast dodawać kolejne przypomnienie do dokumentacji.
 
+
+**Dlaczego i jaki jest koszt.** Jak zatrzymać powtarzające się uwagi z review bez przepalania tokenów na LLM opisuje ścieżka [Zamień zasady w kontrole](/quality/deterministic-gates#sciezka-5-powtarzajace-sie-bledy).
+
 </GuideBox>
 
 ## Tłumaczenie

@@ -15,6 +15,9 @@ description: "The no-comments tool skill from pstack 0.15.51 — a short guide a
 
 **What it gives you.** The agent assesses the subagent's report, applies accepted fixes within scope, and offers to encode constraints in types, tests, or CI checks. It finishes by reporting deletions, fixes, and open work.
 
+
+**Why and at what cost.** See how to turn excuse comments into strict ESLint rules and types in [Turn rules into deterministic gates](/en/quality/deterministic-gates#path-3-slop-and-comments).
+
 </GuideBox>
 
 ## Original documentation

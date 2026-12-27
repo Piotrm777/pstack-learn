@@ -15,6 +15,9 @@ description: Zasada Fix Root Causes z pstack 0.15.51 — omówienie, pełne tłu
 
 **Co daje w praktyce.** Załóżmy, że raport czasami pokazuje pustą datę. Ukrycie pustego pola w raporcie usuwa objaw. Ta zasada każe ustalić, dlaczego data jest pusta, poprawić źródło problemu i sprawdzić inne miejsca, które korzystają z tych samych danych.
 
+
+**Dlaczego i jaki jest koszt.** Pełną ścieżkę od powracającego błędu do testu idempotencji w CI opisuje strona [Zatrzymaj quick-fixy i błędne założenia](/quality/root-cause#sciezka-1-quick-fix).
+
 </GuideBox>
 
 ## Tłumaczenie

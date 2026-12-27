@@ -15,6 +15,9 @@ description: The Bug fix playbook from pstack 0.15.51 — a short guide and the 
 
 **What it gives you.** The agent reproduces the bug itself, narrows down the possible causes, and delegates implementation. It then checks the same case again and reports the result. It does not add safeguards merely because they might help.
 
+
+**Why and at what cost.** See a realistic bad diff, red/green proof, and operational boundaries in [Stop quick fixes and wrong assumptions](/en/quality/root-cause#path-1-quick-fix).
+
 </GuideBox>
 
 ## Original documentation

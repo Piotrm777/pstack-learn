@@ -13,6 +13,9 @@ description: "Understand the code before changing it"
 
 **In practice.** You get an explanation based on code and history that separates evidence from the agent's guesses. This lets you supervise an agent even when it knows the code better than you do.
 
+
+**Why and at what cost.** If an agent keeps patching symptoms instead of root causes, see [Stop quick fixes and wrong assumptions](/en/quality/root-cause#path-1-quick-fix) with a copyable regression test.
+
 </GuideBox>
 
 ## Original documentation

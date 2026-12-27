@@ -8,7 +8,7 @@
     "3": "Skille narzędziowe"
   },
   "counts": {
-    "totalPages": 115,
+    "totalPages": 118,
     "totalLocalizedPages": 230,
     "byBatch": {
       "0": {
@@ -27,7 +27,9 @@
         "pages": 36,
         "localizedPages": 72
       }
-    }
+    },
+    "localizedPages": 236,
+    "quality": 3
   },
   "pages": [
     {
@@ -63,6 +65,42 @@
       "title": {
         "pl": "Jak czytać ten przewodnik",
         "en": "How to read this guide"
+      },
+      "sources": []
+    },
+    {
+      "id": "quality/index",
+      "section": "quality",
+      "batch": 5,
+      "pl": "docs/quality/index.md",
+      "en": "docs/en/quality/index.md",
+      "title": {
+        "pl": "Jaki masz problem?",
+        "en": "What problem are you facing?"
+      },
+      "sources": []
+    },
+    {
+      "id": "quality/root-cause",
+      "section": "quality",
+      "batch": 5,
+      "pl": "docs/quality/root-cause.md",
+      "en": "docs/en/quality/root-cause.md",
+      "title": {
+        "pl": "Zatrzymaj quick-fixy i błędne założenia",
+        "en": "Stop quick fixes and wrong assumptions"
+      },
+      "sources": []
+    },
+    {
+      "id": "quality/deterministic-gates",
+      "section": "quality",
+      "batch": 5,
+      "pl": "docs/quality/deterministic-gates.md",
+      "en": "docs/en/quality/deterministic-gates.md",
+      "title": {
+        "pl": "Zamień zasady w kontrole",
+        "en": "Turn rules into deterministic gates"
       },
       "sources": []
     },

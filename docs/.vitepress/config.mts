@@ -13,6 +13,7 @@ const catalog = JSON.parse(fs.readFileSync(path.join(root, 'docs/.vitepress/cata
 const sections = [
   { id: 'home', pl: 'Początek', en: 'Getting started' },
   { id: 'intro', pl: 'Wprowadzenie', en: 'Introduction' },
+  { id: 'quality', pl: 'Inżynieria jakości', en: 'Code Quality' },
   { id: 'structure', pl: 'Struktura', en: 'Structure' },
   { id: 'entry', pl: 'Punkty wejścia', en: 'Entry points' },
   { id: 'agents', pl: 'Agenci', en: 'Agents' },
@@ -42,6 +43,7 @@ function theme(en: boolean): DefaultTheme.Config {
           { text: en ? 'Agents' : 'Agenci', link: p + '/agents/poteto-agent' }
         ]
       },
+      { text: en ? 'Code Quality' : 'Inżynieria jakości', link: p + '/quality/', activeMatch: p + '/quality/' },
       { text: en ? 'Official guide' : 'Przewodnik', link: p + '/guide/', activeMatch: p + '/guide/' },
       { text: 'Benny', link: p + '/benny/', activeMatch: p + '/benny/' },
       { text: en ? 'Playbooks' : 'Playbooki', link: p + '/playbooks/', activeMatch: p + '/playbooks/' },

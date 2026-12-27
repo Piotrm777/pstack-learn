@@ -13,6 +13,9 @@ description: "Rozumienie kodu"
 
 **Co daje w praktyce.** Otrzymujesz wyjaśnienie oparte na kodzie i historii zmian, w którym dowody są oddzielone od przypuszczeń agenta. Możesz dzięki temu nadzorować agenta, nawet jeśli zna dany kod lepiej od ciebie.
 
+
+**Dlaczego i jaki jest koszt.** Jeśli agent łata objawy zamiast przyczyny źródłowej, zobacz ścieżkę [Zatrzymaj quick-fixy i błędne założenia](/quality/root-cause#sciezka-1-quick-fix) z gotowym testem regresyjnym.
+
 </GuideBox>
 
 ## Tłumaczenie

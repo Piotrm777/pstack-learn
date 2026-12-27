@@ -15,6 +15,9 @@ description: "Skill narzędziowy no-comments z pstack 0.15.51 — omówienie, pe
 
 **Co daje w praktyce.** Agent ocenia raport subagenta, wprowadza przyjęte poprawki w obrębie zakresu i proponuje zapisanie ograniczeń w typach, testach lub kontrolach CI. Na końcu raportuje usunięcia, poprawki i otwarte sprawy.
 
+
+**Dlaczego i jaki jest koszt.** Jak przełożyć komentarze-wymówki na twardą regułę ESLint i typy w CI pokazuje ścieżka [Zamień zasady w kontrole](/quality/deterministic-gates#sciezka-3-slop-i-komentarze).
+
 </GuideBox>
 
 ## Tłumaczenie

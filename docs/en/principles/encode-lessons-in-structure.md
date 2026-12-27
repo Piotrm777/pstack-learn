@@ -15,6 +15,9 @@ description: "The Encode Lessons in Structure principle from pstack 0.15.51 — 
 
 **What it gives you.** If developers regularly forget to add a description to a new configuration field, the project can automatically reject such a configuration during a check instead of adding another reminder to the documentation.
 
+
+**Why and at what cost.** See how to eliminate recurring review feedback without burning LLM tokens in [Turn rules into deterministic gates](/en/quality/deterministic-gates#path-5-recurring-mistakes).
+
 </GuideBox>
 
 ## Original documentation

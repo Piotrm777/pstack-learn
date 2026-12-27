@@ -15,6 +15,9 @@ description: The Fix Root Causes principle from pstack 0.15.51 — a short guide
 
 **What it gives you.** Suppose a report sometimes shows an empty date. Hiding the empty field in the report removes the symptom. This principle requires finding out why the date is empty, correcting the source, and checking other places that use the same data.
 
+
+**Why and at what cost.** See the full path from a recurring bug to a CI idempotency test in [Stop quick fixes and wrong assumptions](/en/quality/root-cause#path-1-quick-fix).
+
 </GuideBox>
 
 ## Original documentation

@@ -15,6 +15,9 @@ description: Playbook Bug fix z pstack 0.15.51 — omówienie, pełne tłumaczen
 
 **Co daje w praktyce.** Agent najpierw sam odtwarza błąd, potem zawęża możliwe przyczyny i deleguje implementację. Na końcu ponownie sprawdza ten sam przypadek i przedstawia wynik. Nie dodaje zabezpieczeń tylko dlatego, że „mogą się przydać”.
 
+
+**Dlaczego i jaki jest koszt.** Zobacz przykład złego diffu, dowodu czerwony/zielony i granicy stosowania w ścieżce [Zatrzymaj quick-fixy i błędne założenia](/quality/root-cause#sciezka-1-quick-fix).
+
 </GuideBox>
 
 ## Tłumaczenie
